@@ -1,3 +1,18 @@
+Make the migrations
+
+    python manage.py makemigrations blog
+    python manage.py migrate
+
+Create super User
+
+    python manage.py createsuperuser
+
+Run server using
+
+    python manage.py runserver 0.0.0.0:8000
+
+Make sure to have an installed MySQL server and don't forget to set up the my.cnf file path.
+
 How to make this automated in Ansible;
 
 ## Production
