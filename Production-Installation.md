@@ -9,6 +9,8 @@
     sudo apt-get install build-essential
     sudo apt-get install python3-dev
     sudo apt-get install python-mysqldb
+    sudo apt-get install xvfb #needed for testing
+    sudo apt-get install firefox #needed for testing
 
 Make the migrations
 
